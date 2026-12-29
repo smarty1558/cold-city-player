@@ -1,0 +1,27 @@
+name: 오류 제보
+description: 예상과 다르게 동작한 부분을 알려 주세요.
+title: "[오류] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        글과 첨부 파일은 모두 공개됩니다. 이름, 개인 폴더 경로, 계정 정보, 인증 코드, 음악 파일, 전체 재생목록과 프로필은 올리지 마세요.
+  - type: input
+    id: version
+    attributes:
+      label: Cold City Player 버전과 foobar2000 버전
+      placeholder: "1.18.1, foobar2000 2.26.5 x64"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 무엇을 할 때 발생하나요?
+      description: 누른 메뉴와 재현 순서를 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 예상한 결과와 실제로 발생한 현상
+    validations:
+      required: true
