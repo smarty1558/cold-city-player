@@ -11,7 +11,12 @@ body:
     id: version
     attributes:
       label: Cold City Player 버전과 foobar2000 버전
-      placeholder: "1.18.1, foobar2000 2.26.5 x64"
+      placeholder: "1.18.2, foobar2000 2.26.5 x64"
+  - type: input
+    id: scale
+    attributes:
+      label: Windows 디스플레이 배율과 해상도
+      placeholder: "125%, 1920×1080"
   - type: textarea
     id: steps
     attributes:
@@ -23,5 +28,6 @@ body:
     id: actual
     attributes:
       label: 예상한 결과와 실제로 발생한 현상
+      description: 말풍선을 우클릭해 진단 기록 저장을 누르면 PC에만 기록이 저장됩니다. 선택한 내용을 직접 확인하고 관련된 부분만 붙여 넣어 주세요.
     validations:
       required: true
