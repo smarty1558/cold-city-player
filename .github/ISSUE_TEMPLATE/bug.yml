@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: Cold City Player 버전과 foobar2000 버전
-      placeholder: "1.18.2, foobar2000 2.26.5 x64"
+      placeholder: "1.18.3, foobar2000 2.26.5 x64"
   - type: input
     id: scale
     attributes:
